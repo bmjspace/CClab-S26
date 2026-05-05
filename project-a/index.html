@@ -1,0 +1,117 @@
+<!-- 
+Template for IMA's Creative Coding Lab 
+
+Project A: Generative Creatures
+CCLaboratories Biodiversity Atlas 
+-->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>[ NAME OF YOUR CREATURE ]</title>
+
+    <!-- allow special characters, including Arabic, Chinese, Korean, Japanese, etc. -->
+    <meta charset="UTF-8">
+    <!-- link the style sheet -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <!-- import p5.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
+    <script>
+        // prevent scrolling when spacebar and arrow keys are pressed.
+        window.addEventListener("keydown", function (e) { if ([32, 37, 38, 39, 40].indexOf(e.keyCode) > -1) { e.preventDefault(); } }, false);
+    </script>
+</head>
+
+<body>
+    <!-- title -->
+    <div id="title-wrapper">
+        <h1 class="headline black">[ To Infinity and Beyond in Anguis's journey! ]</h1>
+    </div>
+
+    <!-- main content -->
+    <div id="main-wrapper">
+        <div id="p5-canvas-container">
+            <!-- This is where your p5 sketch will be appended and appear! -->
+        </div>
+        <div class="two-columns">
+            <div class="left">
+                <h3 class="red">Scientific Name:</h3>
+                <p> Locus Anguis </p>
+
+                <h3 class="red">Discovered by / at:</h3>
+                <p> Dr. Brenna, on March 8th, 2026</p>
+
+                <h3 class="green">Family:</h3>
+                <p> Anguis is a space snake that lost his family in space. Since he needs to survive 
+                    on his own in the dark cold space, we has humans are helping him survive by telling 
+                    him where the food is with the green flashlight. He wants to become a strong and mature 
+                    snake in order to go find his family back to the place he is from. 
+                </p>
+            </div>
+            <div class="right">
+                <h3 class="green">Habitat:</h3>
+                <p> - Likes to move around freely 
+
+                    - Thrives in the dark and cold space 
+
+                    - However doesn't like to be alone in the space, and wants to hunt for the food 
+
+                    - Has the ability to expand its body and stretch itself to try to catch the food 
+
+                    - Likes to chase the green flashlight 
+                </p>
+
+                <h3 class="green">Appearance:</h3>
+                <p> Since it's sad out in the space, it body color is expressing his sadness of
+                    not having a friend that can also hunt down the food with him in space. 
+                </p>
+                </p>
+
+                <h3 class="green">Key Characteristics:</h3>
+                <ul>
+                    <li>Swims in space.</li>
+                    <li>Eats the floating food.</li>
+                    <li>Can expand and shrink 
+                    </li>
+                    <li>Move to the place the mouse clicks and follows the green flashlight</li>
+                </ul>
+            </div>
+        </div>
+        <div class="one-column">
+            <p>
+                <span class="yellow">What we know so far about AUGUIS</span>
+                The entity represented in this code exhibits a reaction and exciting habit by having Auguis express 
+                his strong desire to look for the food that the green flashlight is guiding him to. 
+                Thriving in a digital environment, Auguis tries to chase the pusling moving green flashlight which 
+                Auguis tries his best to catch, but figures that it is hard for them to actually grab the food. 
+                As he is out in the space, he starts to notice that even though certain things may look like they
+                are close for Auguis to catch by expaning his elastic body that he has, however he notices how large 
+                light years or the immense size that space has. 
+                <br>
+                <span class="yellow">Guidelines for human interaction with Auguis</span> Please don't make Auguis feel lonely 
+                as he is placing himself in the cold dark space! In order to make him happy, please help him guide where the 
+                food is by moving your mouse and give signals to Auguis to chase the green light by moving the mouse and click
+                when you see a food floating in space! When you click, Auguis will move to the place that you clicked! Click one 
+                more time after he comes close to you and then he will expand his body to try his best to eat the food! Even though
+                he realizes that he can't grab the food since the space is too large and he actually just sees the food floating in 
+                space, just like how we humans think that we can almost touch the stars, but they are actually light years away. 
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer" class="black">
+        <p>A CCLab project made by Brenna James in Spring Sem 2026</p>
+    </div>
+
+    <!-- Home: Link back to the ATLAS page-->
+    <div id="home">
+        <a href="https://cclab.work/atlas">Back to the ATLAS</a>
+    </div>
+
+    <!-- Include your sketch.js file here -->
+    <script src="sketch.js" type="text/javascript"> </script>
+</body>
+
+</html>
